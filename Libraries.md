@@ -21,7 +21,7 @@ pip install <name of the above libraries>
 (e.g pip install pyinstaller)
 
 ```
-Only do this with the libraries not already integrated with python like the OS library etc.
+Only do this with the libraries that are not already integrated with python.
 
 
 
