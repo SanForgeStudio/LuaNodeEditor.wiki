@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img alt="Logo" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/9b8ce777-3129-455b-b09f-c5b0cc44f64d" width="400" />
+  <img alt="Logo" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/e80e3288-7d94-43fa-9242-cc3e91798e3b" width="400" />
 </div>
 
 
