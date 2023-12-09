@@ -4,13 +4,18 @@
 
 Before installing the application, make sure your system meets the following requirements:
 
-    Operating System: Windows 10 or later
-    Disk Space: Minimum of 200 MB free disk space
+**Operating System:**
+
+Windows 10 or later
+
+**Disk Space:**
+
+Minimum of 200 MB free disk space
 
 
 ## Installation Steps
 
-1. Download the Installer on the release page  [here](https://chat.openai.com/c/your_application_website.com/download).
+1. Download the Latest Installer on the release page  [here](https://github.com/SanForgeStudio/LuaNodeEditor/releases).
 
 
 2. Run the Installer, locate the downloaded installer.exe file and double click on it to run the installation wizard.
