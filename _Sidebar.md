@@ -1,3 +1,3 @@
-Hello👋, Check our other web sources here:
+📖 **Hello everyone feel free to check our other web sources here aswell:**
 
-* [Website](https://www.lua-node-editor.com)
+* 🌐[Website](https://www.lua-node-editor.com)
