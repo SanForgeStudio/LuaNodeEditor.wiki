@@ -4,48 +4,47 @@ To get started with programming within the Lua Node Editor, you first have to un
 ## What are nodes?
 Nodes are graphical elements or building blocks that represent operations, functions etc. These nodes are connected together in a visual workspace to create a program or application. Certain visual programming makes programming more accessible, especially for individuals who may not be familiar with traditional text based coding.
 
-## What nodes do we have?
+
 To begin with the type of nodes, we have a current total of 32 integrated nodes. 
-You can see all the nodes below:
-
-<img alt="flowchart" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/045dd7f4-0a77-45c8-ba7e-ed059574658b" width="600" />
-
+You can see all the current nodes below:
 
 # Node Library
-Here are all the specified nodes.
+To begin with the type of nodes, we have a current total of 32 integrated nodes. 
+You can see all the current nodes and explanation below.
+
 
 | Node Name | Function | Node Sample | Status |
 | ----------| -------- | ------------ |------------ |
-| Entry Node | Entry for every node |<img width="100" alt="Entry Node" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8bcb99a3-d5c5-4afc-9d87-952502406282">| Success |
+| Entry Node | Entry for your script |<img width="100" alt="Entry Node" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8bcb99a3-d5c5-4afc-9d87-952502406282">| Success |
 | Function Declaration | For declaring a function | <img alt="Function Declaration" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/746cadf4-da37-4e96-b2d0-9c90c62cf37f" width="100" />| Being Modified |
-| Function Call| To call a function | <img width="100" alt="Function Call" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/943757d4-5174-4dc9-a42f-b4570e37b6a4"> |
-| Variable Table | Functionality 4 | Image 4 | Success |
-| Variable | Functionality 5 | Image 5 | Being Modified |
-| Expression | Functionality 6 | Image 6 | Success |
-| For Loop | Functionality 7 | Image 7 | Success |
-| Else | Functionality 8 | Image 8 | Success |
-| While Loop | Functionality 9 | Image 9 | Success |
-| If | Functionality 10 | Image 10 | Success |
-| Else If | Functionality 11 | Image 11 | Success |
-| Iterate Pairs | Functionality 12 | Image 12 | Success |
-| Iterate IPairs | Functionality 13 | Image 13 | Success |
-| Node 14 | Functionality 14 | Image 14 | Success |
-| Node 15 | Functionality 15 | Image 15 | Success |
-| Node 16 | Functionality 16 | Image 16 | Success |
-| Node 17 | Functionality 17 | Image 17 | Success |
-| Node 18 | Functionality 18 | Image 18 |
-| Node 19 | Functionality 19 | Image 19 |
-| Node 20 | Functionality 20 | Image 20 |
-| Node 21 | Functionality 21 | Image 21 |
-| Node 22 | Functionality 22 | Image 22 |
-| Node 23 | Functionality 23 | Image 23 |
-| Node 24 | Functionality 24 | Image 24 |
-| Node 25 | Functionality 25 | Image 25 |
-| Node 26 | Functionality 26 | Image 26 |
-| Node 27 | Functionality 27 | Image 27 |
-| Node 28 | Functionality 28 | Image 28 |
-| Node 29 | Functionality 29 | Image 29 |
-| Node 30 | Functionality 30 | Image 30 |
-| Node 31 | Functionality 31 | Image 31 |
-| Node 32 | Functionality 32 | Image 32 |
-| Node 32 | Functionality 32 | Image 32 |
+| Function Call| To call a function | <img width="100" alt="Function Call" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/943757d4-5174-4dc9-a42f-b4570e37b6a4"> | Being Modified |
+| Variable Table | To have multiple variables |<img width="100" alt="Table" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/c96a84c0-fd8a-4998-a435-f12287655a40">| Success |
+| Variable | Invidual variable |<img width="100" alt="variable" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/c369b94f-6965-4a2b-9050-f2ed0f7f8dfa">| Being Modified |
+| Expression | To express a value |<img width="100" alt="expression" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/163e8b24-6c84-4c01-b437-2dc0b6d89b24">| Success |
+| For Loop | Executes a set of statements repeatedly.  | <img width="100" alt="forloop" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/655d9693-2074-47c3-957a-ef823b21798b">| Success |
+| Else | Represents an "else" condition in conditional statements. |<img width="100" alt="else" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/ce711b1d-e7b4-42dc-8270-4825b84a8195">| Success |
+| While Loop | The While Loop executes a set of statements repeatedly as long as a specified condition is true. |<img width="100" alt="whileloop" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8f508141-a6a1-4168-9bfd-f10c82252147">| Has issue |
+| If |  Represents a conditional statement that executes a node if a specified condition is true. | <img width="160" alt="if" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/3c0ac600-20d6-4f0e-96a2-deec8c1dd29c"> | Success |
+| Else If | Represents an "else if" condition in conditional statements, allowing for additional conditions to be checked. |<img width="100" alt="elseif" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/73369e7b-3451-4139-b2be-797fd8c5861d">| Success |
+| Iterate Pairs | Used for iterating through pairs in a collection or data structure.  | Image 12 | Success |
+| Iterate IPairs | Used for iterating through indexed pairs in a collection or data structure. | Image 13 | Success |
+| Divide | Performs a division operation. | Image 14 | Success |
+| Multiply | Performs a multiplication operation. | Image 15 | Success |
+| Add | Performs an addition operation. | Image 16 | Success |
+| Substract | Performs a subtraction operation. | Image 17 | Success |
+| Greater | Checks if one value is greater than another. | Image 18 | Success |
+| Greater or equal | Checks if one value is greater than or equal to another. | Image 19 | Success |
+| Less | Checks if one value is less than another. | Image 20 | Success |
+| Less or equal | Checks if one value is less than or equal to another. | Image 21 | Success |
+| Equal | Checks if two values are equal. | Image 22 | Success |
+| Not Equal | Checks if two values are not equal. | Image 23 | Success |
+| And | Performs a logical AND operation.  | Image 24 | Success |
+| Or | Performs a logical OR operation. | Image 25 | Success |
+| Print | Outputs information to the console or another output stream. | Image 26 | Needs update |
+| Return | Exits a function and returns a value. | Image 27 | Success |
+| Assign | Assigns a value to a variable. | Image 28 | Success |
+| Index Table | Retrieves a value from an array or table using an index. | Image 29 | Success |
+| Index Table by key | Retrieves a value from a table using a key.  | Image 30 | Success |
+| Concat | Concatenates two or more strings or values. | Image 31 | Success |
+| Chain Expression | WIP | Image 32 | WIP|
+
