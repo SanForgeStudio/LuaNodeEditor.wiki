@@ -1,4 +1,4 @@
-# Libraries
+# Installation
 
 For this application certain libraries are used and are important for this application to work.
 
