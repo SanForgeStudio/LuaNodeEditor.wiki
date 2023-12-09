@@ -7,9 +7,11 @@ For this application certain libraries are used and are important for this appli
 - **dearpygui:** A Python wrapper for the Dear PyGui library, which is a simple to use Python GUI framework.
 - **pprint:** Pretty printing module for formatting complex data structures.
 - **threading:** Standard library for working with threads in Python.
-- **LuaNodes:** A custom module or library containing classes related to Lua nodes used in the editor.
 - **pyperclip:** A Python module for cross platform clipboard access.
 - **Pyinstaller:** this is used to distribute the code to a .exe file.
+
+Custom Library:
+- **LuaNodes:** A custom module containing classes related to Lua nodes used in the editor.
 
 ## How to install
 
