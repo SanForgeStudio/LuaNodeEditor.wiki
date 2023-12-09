@@ -28,15 +28,15 @@ that exist within the editor at the moment, you can see all the current nodes be
 | Multiply | Performs a multiplication operation. |<img width="100" alt="Multiply" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/6d72458e-1d74-458c-b2ef-ab0ddeff1d66">| Success |
 | Add | Performs an addition operation. |<img width="100" alt="Add" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8fd37170-51f5-4830-9e52-a2fb9503dae9">| Success |
 | Substract | Performs a subtraction operation.|<img width="100" alt="Substract" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/dea7a358-b409-4967-8058-aadaf63bb08f">| Success |
-| Greater | Checks if one value is greater than another. | Image 18 | Success |
-| Greater or equal | Checks if one value is greater than or equal to another. | Image 19 | Success |
-| Less | Checks if one value is less than another. | Image 20 | Success |
-| Less or equal | Checks if one value is less than or equal to another. | Image 21 | Success |
-| Equal | Checks if two values are equal. | Image 22 | Success |
-| Not Equal | Checks if two values are not equal. | Image 23 | Success |
-| And | Performs a logical AND operation.  | Image 24 | Success |
-| Or | Performs a logical OR operation. | Image 25 | Success |
-| Print | Outputs information to the console or another output stream. | Image 26 | Needs update |
+| Greater | Checks if one value is greater than another. | <img width="100" alt="Greater" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/9f91af41-263b-45a5-aaa6-a5e25f15b618">| Success |
+| Greater or equal | Checks if one value is greater than or equal to another. |<img width="100" alt="GreaterOrEqual" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/92f3f1f8-a91d-4364-8431-078f1e7c374c">| Success |
+| Less | Checks if one value is less than another. |<img width="100" alt="Less" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/b8e49f50-a905-4251-8250-10f9a2df0a62">| Success |
+| Less or equal | Checks if one value is less than or equal to another. |<img width="100" alt="LessOrEqual" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/e4515432-f57e-456f-9770-9d6a639e128e">| Success |
+| Equal | Checks if two values are equal. |<img width="100" alt="Equal" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/75a6d8bb-e31d-41ee-8d81-574c50ef3781">| Success |
+| Not Equal | Checks if two values are not equal. |<img width="100" alt="NotEqual" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/a521e768-9834-47de-b517-e849880f1ada">| Success |
+| And | Performs a logical AND operation.|<img width="100" alt="AND" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/320a2ad6-5597-4962-b9e0-072e5cea9261">| Success |
+| Or | Performs a logical OR operation. |<img width="100" alt="OR" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/686c1654-1385-4c75-994f-aa7a9b613819">| Success |
+| Print | Outputs information to the console or another output stream. | <img width="100" alt="Print" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/703de525-80f3-417c-8906-115622fb0fb9">| Needs update |
 | Return | Exits a function and returns a value. |<img width="100" alt="Return" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/409d86e8-ed17-4674-b844-6f877ee83d8c">| Success |
 | Assign | Assigns a value to a variable. |<img width="100" alt="Assign" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/a14e18d5-0646-4677-b1d7-6ea7b11d582b">| Success |
 | Index Table | Retrieves a value from an array or table using an index. |<img width="100" alt="IndexTable" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/4c7a588f-7343-459a-a911-7ef748c0247c">| Success |
@@ -46,3 +46,5 @@ that exist within the editor at the moment, you can see all the current nodes be
 
 # Upcomming Nodes
 Here will be a list of new nodes in the future.
+
+* Currently none to display
