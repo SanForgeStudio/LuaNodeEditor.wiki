@@ -24,14 +24,14 @@ that exist within the editor at the moment, you can see all the current nodes be
 | For Loop | Executes a set of statements repeatedly.  | <img width="100" alt="forloop" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/655d9693-2074-47c3-957a-ef823b21798b">| Success |
 | Else | Represents an "else" condition in conditional statements. |<img width="100" alt="else" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/ce711b1d-e7b4-42dc-8270-4825b84a8195">| Success |
 | While Loop | The While Loop executes a set of statements repeatedly as long as a specified condition is true. |<img width="100" alt="whileloop" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8f508141-a6a1-4168-9bfd-f10c82252147">| Has issue |
-| If |  Represents a conditional statement that executes a node if a specified condition is true. | <img width="160" alt="if" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/3c0ac600-20d6-4f0e-96a2-deec8c1dd29c"> | Success |
+| If |  Represents a conditional statement that executes a node if a specified condition is true. | <img width="100" alt="if" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/3c0ac600-20d6-4f0e-96a2-deec8c1dd29c"> | Success |
 | Else If | Represents an "else if" condition in conditional statements, allowing for additional conditions to be checked. |<img width="100" alt="elseif" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/73369e7b-3451-4139-b2be-797fd8c5861d">| Success |
-| Iterate Pairs | Used for iterating through pairs in a collection or data structure.  | Image 12 | Success |
-| Iterate IPairs | Used for iterating through indexed pairs in a collection or data structure. | Image 13 | Success |
-| Divide | Performs a division operation. | Image 14 | Success |
-| Multiply | Performs a multiplication operation. | Image 15 | Success |
-| Add | Performs an addition operation. | Image 16 | Success |
-| Substract | Performs a subtraction operation. | Image 17 | Success |
+| Iterate Pairs | Used for iterating through pairs in a collection or data structure.  |<img width="100" alt="Pairs" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/dcfb9e0f-2df2-4a2e-8a6e-a52432b5cf29">| Success |
+| Iterate IPairs | Used for iterating through indexed pairs in a collection or data structure. |<img width="100" alt="Ipairs" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/c5f9a819-cedc-45b6-b7db-d7d65e6e5025">| Success |
+| Divide | Performs a division operation. |<img width="100" alt="Divide" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/205c9a7c-0af1-4ad5-9a61-2641c2835a35">| Success |
+| Multiply | Performs a multiplication operation. |<img width="100" alt="Multiply" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/6d72458e-1d74-458c-b2ef-ab0ddeff1d66">| Success |
+| Add | Performs an addition operation. |<img width="100" alt="Add" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8fd37170-51f5-4830-9e52-a2fb9503dae9">| Success |
+| Substract | Performs a subtraction operation.|<img width="100" alt="Substract" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/dea7a358-b409-4967-8058-aadaf63bb08f">| Success |
 | Greater | Checks if one value is greater than another. | Image 18 | Success |
 | Greater or equal | Checks if one value is greater than or equal to another. | Image 19 | Success |
 | Less | Checks if one value is less than another. | Image 20 | Success |
