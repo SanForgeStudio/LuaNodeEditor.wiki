@@ -41,10 +41,12 @@ that exist within the editor at the moment, you can see all the current nodes be
 | And | Performs a logical AND operation.  | Image 24 | Success |
 | Or | Performs a logical OR operation. | Image 25 | Success |
 | Print | Outputs information to the console or another output stream. | Image 26 | Needs update |
-| Return | Exits a function and returns a value. | Image 27 | Success |
-| Assign | Assigns a value to a variable. | Image 28 | Success |
-| Index Table | Retrieves a value from an array or table using an index. | Image 29 | Success |
-| Index Table by key | Retrieves a value from a table using a key.  | Image 30 | Success |
-| Concat | Concatenates two or more strings or values. | Image 31 | Success |
-| Chain Expression | WIP | Image 32 | WIP|
+| Return | Exits a function and returns a value. |<img width="100" alt="Return" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/409d86e8-ed17-4674-b844-6f877ee83d8c">| Success |
+| Assign | Assigns a value to a variable. |<img width="100" alt="Assign" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/a14e18d5-0646-4677-b1d7-6ea7b11d582b">| Success |
+| Index Table | Retrieves a value from an array or table using an index. |<img width="100" alt="IndexTable" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/4c7a588f-7343-459a-a911-7ef748c0247c">| Success |
+| Index Table by key | Retrieves a value from a table using a key.  |<img width="100" alt="IndexTableKey" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/94a2f62c-8445-44d8-8636-f2c664a27e87">| Success |
+| Concat | Concatenates two or more strings or values. |<img width="100" alt="Concat" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/99877a5a-8bcd-4149-8934-0350e2a609f9">| Success |
+| Chain Expression | WIP | <img width="110" alt="ChainExpression" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/e7c41064-fa2e-4975-865c-5b9b93f65ae4"> | WIP|
 
+# Upcomming Nodes
+Here will be a list of new nodes in the future.
