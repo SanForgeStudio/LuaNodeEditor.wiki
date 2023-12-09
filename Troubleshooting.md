@@ -9,7 +9,7 @@ Solution:
 
 * Run as Administrator, Sometimes its helpful  to run the installer or application as an administrator to avoid permission related issues.
 
-## Performance Problems:
+## Performance Problems
 The Lua Node Editor is slow or unresponsive.
 
 Solution:
