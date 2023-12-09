@@ -8,9 +8,9 @@ Nodes are graphical elements or building blocks that represent operations, funct
 To begin with the type of nodes, we have a current total of 32 integrated nodes. 
 You can see all the current nodes below:
 
-# Node Library
+# Integrated Nodes
 To begin with the type of nodes, we have a current total of 32 integrated nodes. 
-You can see all the current nodes and explanation below.
+that exist within the editor at the moment, you can see all the current nodes below.
 
 
 | Node Name | Function | Node Sample | Status |
