@@ -76,7 +76,7 @@ Calculator()
 ```
 *If you did that successfully the code above should also be your generated code syntax.*
 
-If you did all of this then you have succesfully divided something in 2 you can use a online Lua compiler to check out the results.
+If you did all of this then you have succesfully divided something in 2. You can use any online Lua compiler to check out the results.
 
 
 
