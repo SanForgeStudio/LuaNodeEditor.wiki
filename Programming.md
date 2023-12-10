@@ -16,7 +16,7 @@ Then you can add and connect a Variable Table, to create 1 or multiple variables
 
 <img width="304" alt="Connect 1" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/a0869124-c1eb-4626-80d6-94967c4b6210">
 
-Right now we call the table a Divider and add a variable called Divide with a value of 500, it can be any nummeric value that you want.
+We call the table a Divider and add a variable entry called Divide with a value of 500, it can be any nummeric value that you want.
 By having just that node it can already give you a output when generating your code
 
 *Generated syntax results*
