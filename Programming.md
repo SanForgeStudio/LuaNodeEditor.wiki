@@ -63,7 +63,7 @@ After you added the variable you can simply add a Divide and a Print node, and h
 
 <img width="500" alt="finalresult" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8c1176f6-6ec0-4554-ac57-4810499bea8b">
 
-*Generated syntax results*
+*Final generated syntax results*
 ```lua
 local Divider = {
     Divide = 500,
