@@ -48,3 +48,9 @@ that exist within the editor at the moment, you can see all the current nodes be
 Here will be a list of new nodes in the future.
 
 * Currently none to display
+
+# External Nodes
+
+Here is be a list of external nodes.
+
+* Currently none to display
