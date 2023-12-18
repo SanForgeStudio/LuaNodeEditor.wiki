@@ -59,7 +59,7 @@ Calculator()
 ```
 *If you did that successfully the code above should also be your generated code syntax.*
 
-After you added the variable you can simply add a Divide and a Print node, and hook them to eachother like the sample, this simply allows to print the divided number to any lua compiler.
+After you added the variable you can simply add a Divide and a Print node, and hook them to eachother like the sample image, this simply allows to print the divided number in 2, to any lua compiler.
 
 <img width="500" alt="finalresult" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8c1176f6-6ec0-4554-ac57-4810499bea8b">
 
@@ -70,7 +70,7 @@ local Divider = {
 }
 local function Calculator()
     local Splicer = Divider.Divide
-    print(Splicer / 2)
+    print(Splicer / 2) -- Added the print and divide operation.
 end
 Calculator()
 ```
