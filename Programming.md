@@ -2,8 +2,8 @@
 To program with these nodes we first have to understand some basic logic about Lua. Like most programming and scripting languages, you have variables, functions, operators, Control Structures etc, you are probably wondering why should I use nodes?
 
 
-To give an example our nodes act the same as writing the logic itself only easier.
-Meaning if I want to build a simple script to divide something using a function we can see how this unfolds.
+To give an example our nodes act the same as writing the logic itself only visually.
+Meaning if I want to build a simple mathmatical script to divide something using a function, we can see how this unfolds.
 
 
 ## Creating a DivideBy script
@@ -76,7 +76,7 @@ Calculator()
 ```
 *If you did that successfully the code above should also be your generated code syntax.*
 
-If you did all of this then you have succesfully divided something in 2. You can use any online Lua compiler to check out the results.
+If you did all of this then you have succesfully divided 500 in 2 using pure visual logic. You can use any online Lua compiler to check out the results.
 
 
 
