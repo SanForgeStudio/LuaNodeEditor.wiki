@@ -77,6 +77,7 @@ Calculator()
 *If you did that successfully the code above should also be your generated code syntax.*
 
 If you did all of this then you have succesfully divided 500 in 2 using pure visual logic. You can use any online Lua compiler to check out the results.
+in which the output will be 250.
 
 
 
