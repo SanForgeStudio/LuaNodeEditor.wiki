@@ -9,12 +9,13 @@ For this application certain libraries are used and are important for this appli
 - **threading:** Standard library for working with threads in Python.
 - **pyperclip:** A Python module for cross platform clipboard access.
 - **Pyinstaller:** this is used to distribute the code to a .exe file.
-
-Custom Library:
 - **LuaNodes:** A custom module containing classes related to Lua nodes used in the editor.
 
-## How to install
+**Already Integrated:**
+- **OS:** Standard library for interacting with the operating system.
+- **threading:** Standard library for working with threads in Python.
 
+## How to install
 It is pretty simple with all of the libraries mentioned you will install the latest python first, then open your command prompt and type:
 
 ```python
