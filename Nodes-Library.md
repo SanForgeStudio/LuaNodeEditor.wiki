@@ -42,15 +42,17 @@ that exist within the editor at the moment, you can see all the current nodes be
 | Index Table | Retrieves a value from an array or table using an index. |<img width="100" alt="IndexTable" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/4c7a588f-7343-459a-a911-7ef748c0247c">| Success |
 | Index Table by key | Retrieves a value from a table using a key.  |<img width="100" alt="IndexTableKey" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/94a2f62c-8445-44d8-8636-f2c664a27e87">| Success |
 | Concat | Concatenates two or more strings or values. |<img width="100" alt="Concat" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/99877a5a-8bcd-4149-8934-0350e2a609f9">| Success |
-| Chain Expression | WIP | <img width="110" alt="ChainExpression" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/e7c41064-fa2e-4975-865c-5b9b93f65ae4"> | WIP|
+| Chain Expression | a chain expression typically refers to a series of method or function calls performed consecutively on the result of the previous call | <img width="110" alt="ChainExpression" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/e7c41064-fa2e-4975-865c-5b9b93f65ae4"> | Success|
 
 # Upcomming Nodes
 Here will be a list of new nodes in the future.
 
-* Currently none to display
+| Node Name | Function | Node Sample | Status |
+| ----------| -------- | ------------ |------------ |
+| Exclusive Or | The XOR (exclusive or) operator is a operator that returns true if an odd number of its operands are true, and false otherwise.| No Image| WIP|
 
 # External Nodes
 
-Here is be a list of external nodes.
+Here will be a list of external nodes from either plugins or addons.
 
 * Currently none to display
