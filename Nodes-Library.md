@@ -25,7 +25,7 @@ that exist within the editor at the moment, you can see all the current nodes be
 | Iterate Pairs | Used for iterating through pairs in a collection or data structure.  |<img width="100" alt="Pairs" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/dcfb9e0f-2df2-4a2e-8a6e-a52432b5cf29">| Success |
 | Iterate IPairs | Used for iterating through indexed pairs in a collection or data structure. |<img width="100" alt="Ipairs" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/c5f9a819-cedc-45b6-b7db-d7d65e6e5025">| Success |
 | Divide | Performs a division operation. |<img width="100" alt="Divide" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/205c9a7c-0af1-4ad5-9a61-2641c2835a35">| Success |
-| Modulus | Performs a modulus operation. |<img width="100" alt="Modulus" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/bea3e37d-d513-4775-bb78-7de815e1cf2a">| New |
+| Modulus | Performs a modulus operation. |<img width="100" alt="Modulus" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/bea3e37d-d513-4775-bb78-7de815e1cf2a">| [New](https://github.com/SanForgeStudio/LuaNodeEditor/issues/23) |
 | Multiply | Performs a multiplication operation. |<img width="100" alt="Multiply" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/6d72458e-1d74-458c-b2ef-ab0ddeff1d66">| Success |
 | Add | Performs an addition operation. |<img width="100" alt="Add" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/8fd37170-51f5-4830-9e52-a2fb9503dae9">| Success |
 | Substract | Performs a subtraction operation.|<img width="100" alt="Substract" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/dea7a358-b409-4967-8058-aadaf63bb08f">| Success |
@@ -36,7 +36,7 @@ that exist within the editor at the moment, you can see all the current nodes be
 | Equal | Checks if two values are equal. |<img width="100" alt="Equal" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/75a6d8bb-e31d-41ee-8d81-574c50ef3781">| Success |
 | Not Equal | Checks if two values are not equal. |<img width="100" alt="NotEqual" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/a521e768-9834-47de-b517-e849880f1ada">| Success |
 | And | Performs a logical AND operation.|<img width="100" alt="AND" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/320a2ad6-5597-4962-b9e0-072e5cea9261">| Success |
-| Not | Performs a logical NOT operation.|<img width="100" alt="NOT" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/f178dcb6-e731-4c18-b329-505babda1a50">| New |
+| Not | Performs a logical NOT operation.|<img width="100" alt="NOT" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/f178dcb6-e731-4c18-b329-505babda1a50">| [New](https://github.com/SanForgeStudio/LuaNodeEditor/issues/22) |
 | Or | Performs a logical OR operation. |<img width="100" alt="OR" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/686c1654-1385-4c75-994f-aa7a9b613819">| Success |
 | Print | Outputs information to the console or another output stream. | <img width="100" alt="Print" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/703de525-80f3-417c-8906-115622fb0fb9">| [Needs new update](https://github.com/SanForgeStudio/LuaNodeEditor/issues/9)|
 | Return | Exits a function and returns a value. |<img width="100" alt="Return" src="https://github.com/SanForgeStudio/LuaNodeEditor/assets/97965051/409d86e8-ed17-4674-b844-6f877ee83d8c">| Success |
