@@ -9,7 +9,8 @@ For this application certain libraries are used and are important for this appli
 - **threading:** Standard library for working with threads in Python.
 - **pyperclip:** A Python module for cross platform clipboard access.
 - **Pyinstaller:** this is used to distribute the code to a .exe file.
-- **LuaNodes:** A custom module containing classes related to Lua nodes used in the editor.
+- **Lupa** A library that allows to run Lua code in the application.
+- **LuaNodes:** A custom build-in module containing classes related to Lua nodes used in the editor.
 
 **Already Integrated:**
 - **OS:** Standard library for interacting with the operating system.
