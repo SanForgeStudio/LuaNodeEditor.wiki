@@ -15,6 +15,7 @@ For this application certain libraries are used and are important for this appli
 **Already Integrated:**
 - **OS:** Standard library for interacting with the operating system.
 - **threading:** Standard library for working with threads in Python.
+- **LuaNodes:** A custom build-in module containing classes related to Lua nodes used in the editor.
 
 ## How to install
 It is pretty simple with all of the libraries mentioned you will install the latest python first, then open your command prompt and type:
