@@ -11,6 +11,7 @@ For this application certain libraries are used and are important for this appli
 - **Pyinstaller:** this is used to distribute the code to a .exe file.
 - **Lupa** A library that allows to run Lua code in the application.
 - **LuaNodes:** A custom build-in module containing classes related to Lua nodes used in the editor.
+- **Pillow:** A library that adds image processing capabilities.
 
 **Already Integrated:**
 
